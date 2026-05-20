@@ -1,0 +1,3 @@
+PySide6>=6.6
+pyvisa>=1.14
+numpy>=1.26
